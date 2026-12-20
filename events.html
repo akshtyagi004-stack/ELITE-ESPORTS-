@@ -7,103 +7,260 @@
 <title>School Events | Indian Children's Academy</title>
 
 <style>
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:'Segoe UI',Arial,sans-serif;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-body{
-background:#f4f7fc;
-color:#263449;
-line-height:1.7;
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+    color: #26344a;
 }
 
-header{
-background:white;
-padding:15px 6%;
-display:flex;
-justify-content:space-between;
-align-items:center;
-box-shadow:0 3px 15px #0001;
-position:sticky;
-top:0;
-z-index:100;
+header {
+    background: #082b65;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
 }
 
-.logo{
-display:flex;
-align-items:center;
-gap:12px;
+header h1 {
+    color: #f4c44e;
+    font-size: 30px;
 }
 
-.logo-icon{
-background:#092c70;
-color:#e9b949;
-border:2px solid #e9b949;
-border-radius:50%;
-padding:12px;
-font-weight:bold;
+header p {
+    margin-top: 10px;
 }
 
-.logo h2{
-color:#092c70;
-font-size:17px;
+nav {
+    background: #061e49;
+    padding: 16px 8px;
+    text-align: center;
 }
 
-.logo p{
-font-size:10px;
-letter-spacing:2px;
-color:#777;
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 8px 12px;
+    display: inline-block;
 }
 
-nav{
-display:flex;
-gap:20px;
+nav a:hover {
+    color: #f4c44e;
 }
 
-nav a{
-text-decoration:none;
-color:#092c70;
-font-size:13px;
-font-weight:bold;
+.hero {
+    background: linear-gradient(120deg,#082b65,#2059a4);
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
 }
 
-nav a:hover,nav .active{
-color:#d49b24;
+.hero h2 {
+    font-size: 38px;
+    color: #f4c44e;
+    margin-bottom: 15px;
 }
 
-.hero{
-background:linear-gradient(120deg,#061d4b,#164b9c);
-color:white;
-text-align:center;
-padding:95px 20px;
+.hero p {
+    font-size: 17px;
+    line-height: 1.7;
 }
 
-.hero small{
-color:#e9b949;
-letter-spacing:4px;
-font-weight:bold;
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 45px 20px;
 }
 
-.hero h1{
-font-size:45px;
-margin:12px 0;
+.section-title {
+    text-align: center;
+    color: #082b65;
+    font-size: 30px;
+    margin-bottom: 12px;
 }
 
-.hero h1 span{
-color:#e9b949;
+.subtitle {
+    text-align: center;
+    color: #68768a;
+    margin-bottom: 35px;
 }
 
-.hero p{
-color:#dce7f9;
+.events {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+    gap: 22px;
 }
 
-.container{
-max-width:1100px;
-margin:auto;
-padding:65px 20px;
+.event-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.09);
+    transition: 0.3s;
 }
 
-.title{
+.event-card:hover {
+    transform: translateY(-6px);
+}
+
+.event-icon {
+    background: #082b65;
+    color: #f4c44e;
+    font-size: 48px;
+    text-align: center;
+    padding: 30px;
+}
+
+.event-content {
+    padding: 22px;
+}
+
+.event-content h3 {
+    color: #082b65;
+    margin-bottom: 12px;
+}
+
+.event-content p {
+    color: #68768a;
+    line-height: 1.6;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 18px;
+}
+
+.gallery-box {
+    background: #e1e9f5;
+    border: 2px dashed #9aacc6;
+    border-radius: 10px;
+    min-height: 170px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    color: #082b65;
+}
+
+footer {
+    background: #061e49;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>INDIAN CHILDREN'S ACADEMY</h1>
+    <p>Learn • Grow • Succeed</p>
+</header>
+
+<nav>
+    <a href="index.html">HOME</a>
+    <a href="school.html">SCHOOL INFORMATION</a>
+    <a href="events.html">EVENTS</a>
+    <a href="contact.html">CONTACT US</a>
+</nav>
+
+<section class="hero">
+    <h2>Our School Events</h2>
+    <p>
+        Celebrating Learning, Creativity, Talent and Togetherness.
+        <br>
+        Every Event Creates a Beautiful Memory!
+    </p>
+</section>
+
+<div class="container">
+
+    <h2 class="section-title">Celebrations & Activities</h2>
+    <p class="subtitle">
+        Discover the different celebrations and activities at ICA.
+    </p>
+
+    <div class="events">
+
+        <div class="event-card">
+            <div class="event-icon">🎭</div>
+            <div class="event-content">
+                <h3>Annual Function</h3>
+                <p>A celebration of students' creativity, confidence and talent through performances and activities.</p>
+            </div>
+        </div>
+
+        <div class="event-card">
+            <div class="event-icon">🏆</div>
+            <div class="event-content">
+                <h3>Sports Day</h3>
+                <p>Encouraging teamwork, sportsmanship and participation through exciting sports activities.</p>
+            </div>
+        </div>
+
+        <div class="event-card">
+            <div class="event-icon">🇮🇳</div>
+            <div class="event-content">
+                <h3>Independence Day</h3>
+                <p>Celebrating our nation's freedom with patriotic activities and cultural performances.</p>
+            </div>
+        </div>
+
+        <div class="event-card">
+            <div class="event-icon">🎉</div>
+            <div class="event-content">
+                <h3>Republic Day</h3>
+                <p>Remembering our Constitution and celebrating the spirit of unity and patriotism.</p>
+            </div>
+        </div>
+
+        <div class="event-card">
+            <div class="event-icon">🎨</div>
+            <div class="event-content">
+                <h3>Art & Drawing</h3>
+                <p>Providing opportunities for students to express their imagination and artistic creativity.</p>
+            </div>
+        </div>
+
+        <div class="event-card">
+            <div class="event-icon">🔬</div>
+            <div class="event-content">
+                <h3>Science Activities</h3>
+                <p>Encouraging curiosity, observation and learning through science-related activities.</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div class="container">
+    <h2 class="section-title">Our Event Gallery</h2>
+    <p class="subtitle">
+        Special memories from Indian Children's Academy.
+    </p>
+
+    <div class="gallery">
+        <div class="gallery-box">📷<br>Event Photo 1</div>
+        <div class="gallery-box">📷<br>Event Photo 2</div>
+        <div class="gallery-box">📷<br>Event Photo 3</div>
+        <div class="gallery-box">📷<br>Event Photo 4</div>
+    </div>
+</div>
+
+<footer>
+    <h3>INDIAN CHILDREN'S ACADEMY</h3>
+    <p>Lal Kuan, Ghaziabad, Uttar Pradesh</p>
+    <p>© 2026 ICA | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
