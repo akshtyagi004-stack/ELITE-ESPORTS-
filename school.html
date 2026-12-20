@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>School Information | ICA</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f7fc;
+color:#263449;
+line-height:1.7;
+}
+
+header{
+background:white;
+padding:15px 7%;
+display:flex;
+align-items:center;
+justify-content:space-between;
+box-shadow:0 3px 15px #0001;
+position:sticky;
+top:0;
+z-index:100;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.logo-icon{
+background:#092c70;
+color:#e9b949;
+border:2px solid #e9b949;
+border-radius:50%;
+padding:12px;
+font-weight:bold;
+}
+
+.logo h2{
+color:#092c70;
+font-size:18px;
+}
+
+.logo p{
+font-size:11px;
+letter-spacing:2px;
+color:#777;
+}
+
+nav{
+display:flex;
+gap:20px;
+}
+
+nav a{
+text-decoration:none;
+color:#092c70;
+font-weight:bold;
+font-size:14px;
+}
+
+nav a:hover,nav .active{
+color:#c18b1c;
+}
+
+.hero{
+background:linear-gradient(120deg,#061d4b,#164b9c);
+color:white;
+text-align:center;
+padding:85px 20px;
+}
+
+.hero h1{
+font-size:42px;
+margin-bottom:12px;
+}
+
+.hero span{
+color:#e9b949;
+}
+
+.hero p{
+color:#dce7f9;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:65px 20px;
+}
+
+.title{
+text-align:center;
+margin-bottom:40px;
+}
+
+.title small{
+color:#bd8a20;
+letter-spacing:3px;
+font-weight:bold;
+}
+
+.title h2{
+font-size:32px;
+color:#092c70;
+margin-top:8px;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:35px;
+align-items:center;
+}
+
+.about-box{
+background:linear-gradient(145deg,#092c70,#1b559e);
+color:white;
+padding:45px 20px;
+text-align:center;
+border-radius:12px;
+}
+
+.about-box h2{
+font-size:65px;
+color:#e9b949;
+}
+
+.about-text h2{
+color:#092c70;
+margin-bottom:15px;
+}
+
+.about-text p{
+color:#66758a;
+margin-bottom:12px;
+}
+
+.classes{
+background:white;
+}
+
+.class-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+}
+
+.card{
+background:white;
+padding:28px 20px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 5px 20px #0000000d;
+border-bottom:3px solid #e9b949;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-7px);
+}
+
+.card .icon{
+font-size:38px;
+margin-bottom:12px;
+}
+
+.card h3{
+color:#092c70;
+margin-bottom:8px;
+}
+
+.card p{
+font-size:14px;
+color:#718096;
+}
+
+.owner{
+background:#092c70;
+color:white;
+text-align:center;
+padding:60px 20px;
+}
+
+.owner h2{
+color:#e9b949;
+font-size:30px;
+}
+
+.owner p{
+margin-top:10px;
+color:#dce7f9;
+}
+
+.transport-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:25px;
+max-width:750px;
+margin:auto;
+}
+
+.transport-card{
+background:white;
+text-align:center;
+padding:35px;
+border-radius:12px;
+box-shadow:0 5px 20px #00000010;
+}
+
+.transport-card h2{
+font-size:48px;
+color:#092c70;
+}
+
+.transport-card p{
+font-weight:bold;
+}
+
+footer{
+background:#061a3c;
+color:white;
+text-align:center;
+padding:35px 15px;
+}
+
+footer h2{
+color:#e9b949;
+}
+
+footer p{
+color:#c5d2e6;
+font-size:14px;
+}
+
+@media(max-width:750px){
+
+header{
+flex-direction:column;
+gap:15px;
+}
+
+nav{
+flex-wrap:wrap;
+justify-content:center;
+gap:12px;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+.class-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+.hero h1{
+font-size:32px;
+}
+}
+
+@media(max-width:480px){
+
+.class-grid,.transport-grid{
+grid-template-columns:1fr;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<div class="logo-icon">ICA</div>
+<div>
+<h2>INDIAN CHILDREN'S ACADEMY</h2>
+<p>LEARN • GROW • SUCCEED</p>
+</div>
+</div>
+
+<nav>
+<a href="index.html">HOME</a>
+<a href="school.html" class="active">SCHOOL INFORMATION</a>
+<a href="events.html">EVENTS</a>
+<a href="contact.html">CONTACT US</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>School <span>Information</span></h1>
+
+<p>Discover Indian Children's Academy, Lal Kuan, Ghaziabad</p>
+
+</section>
+
+<section class="container">
+
+<div class="title">
+<small>ABOUT ICA</small>
+<h2>Welcome To Our School</h2>
+</div>
+
+<div class="about">
+
+<div class="about-box">
+<h2>ICA</h2>
+<h2 style="font-size:23px;color:white">
+INDIAN CHILDREN'S ACADEMY
+</h2>
+<p>Learn • Grow • Succeed</p>
+</div>
+
+<div class="about-text">
+
+<h2>About Indian Children's Academy</h2>
+
+<p>
+Indian Children's Academy (ICA) is located at
+Lal Kuan, Ghaziabad, Uttar Pradesh.
+</p>
+
+<p>
+The school provides education from Nursery
+to Class XII and aims to encourage students
+towards knowledge, creativity and personal growth.
+</p>
+
+<p>
+Our focus is on creating a supportive
+environment for learning and development.
+</p>
+
+</div>
+
+</div>
+</section>
+
+<section class="classes">
+
+<div class="container">
+
+<div class="title">
+<small>ACADEMIC PROGRAMME</small>
+<h2>Classes & Education</h2>
+<p>Educational journey from Nursery to Class XII.</p>
+</div>
+
+<div class="class-grid">
+
+<div class="card">
+<div class="icon">🧸</div>
+<h3>Nursery</h3>
+<p>Early childhood learning.</p>
+</div>
+
+<div class="card">
+<div class="icon">📚</div>
+<h3>Primary Education</h3>
+<p>Building strong learning foundations.</p>
+</div>
+
+<div class="card">
+<div class="icon">🎓</div>
+<h3>Secondary Education</h3>
+<p>Developing academic knowledge.</p>
+</div>
+
+<div class="card">
+<div class="icon">🏆</div>
+<h3>Senior Secondary</h3>
+<p>Education up to Class XII.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="container">
+
+<div class="title">
+<small>LEARNING RESOURCES</small>
+<h2>Our Laboratories</h2>
+<p>Supporting practical learning and technology education.</p>
+</div>
+
+<div class="class-grid">
+
+<div class="card">
+<div class="icon">💻</div>
+<h3>Computer Lab</h3>
+<p>A dedicated space for computer education and digital learning.</p>
+</div>
+
+<div class="card">
+<div class="icon">🔬</div>
+<h3>Science Labs</h3>
+<p>Laboratory facilities supporting science education and practical learning.</p>
+</div>
+
+<div class="card">
+<div class="icon">🖥️</div>
+<h3>ICT Labs</h3>
+<p>Facilities supporting information and communication technology learning.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="owner">
+
+<h2>School Management</h2>
+
+<p style="font-size:35px;margin-top:20px">👨‍💼</p>
+
+<h2>Mr. Mukesh Sharma</h2>
+
+<p>School Owner</p>
+
+<p>
+Indian Children's Academy<br>
+Lal Kuan, Ghaziabad, Uttar Pradesh
+</p>
+
+</section>
+
+<section class="container">
+
+<div class="title">
+<small>TRANSPORT FACILITY</small>
+<h2>School Transportation</h2>
+<p>Transport resources available at ICA.</p>
+</div>
+
+<div class="transport-grid">
+
+<div class="transport-card">
+<div style="font-size:45px">🚌</div>
+<h2>03</h2>
+<p>School Buses</p>
+</div>
+
+<div class="transport-card">
+<div style="font-size:45px">🚐</div>
+<h2>05</h2>
+<p>School Vans</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>INDIAN CHILDREN'S ACADEMY</h2>
+
+<p>Learn • Grow • Succeed</p>
+
+<p>Lal Kuan, Ghaziabad, Uttar Pradesh</p>
+
+<p style="margin-top:15px">
+© 2026 Indian Children's Academy. All Rights Reserved.
+</p>
+
+</footer>
+
+</body>
+</html> 
