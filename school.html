@@ -3,280 +3,167 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>School Information | Indian Children's Academy</title>
 
-<title>School Information | ICA</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:Arial, sans-serif;
-scroll-behavior:smooth;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-body{
-background:#f5f7fc;
-color:#263449;
-line-height:1.7;
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f7f5f0;
+    color: #17243b;
 }
 
-header{
-background:white;
-padding:15px 7%;
-display:flex;
-align-items:center;
-justify-content:space-between;
-box-shadow:0 3px 15px #0001;
-position:sticky;
-top:0;
-z-index:100;
+header {
+    background: #101d35;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    border-bottom: 4px solid #d6bd82;
 }
 
-.logo{
-display:flex;
-align-items:center;
-gap:12px;
+.logo {
+    color: #e4cc95;
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    font-weight: bold;
 }
 
-.logo-icon{
-background:#092c70;
-color:#e9b949;
-border:2px solid #e9b949;
-border-radius:50%;
-padding:12px;
-font-weight:bold;
+header p {
+    margin-top: 8px;
+    letter-spacing: 2px;
+    font-size: 13px;
 }
 
-.logo h2{
-color:#092c70;
-font-size:18px;
+nav {
+    background: #172640;
+    padding: 16px 8px;
+    text-align: center;
 }
 
-.logo p{
-font-size:11px;
-letter-spacing:2px;
-color:#777;
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px 13px;
+    font-size: 13px;
+    font-weight: 500;
+    display: inline-block;
 }
 
-nav{
-display:flex;
-gap:20px;
+nav a:hover {
+    color: #e4cc95;
 }
 
-nav a{
-text-decoration:none;
-color:#092c70;
-font-weight:bold;
-font-size:14px;
+.hero {
+    background: linear-gradient(135deg, #101d35, #263b5c);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
 }
 
-nav a:hover,nav .active{
-color:#c18b1c;
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    color: #e4cc95;
 }
 
-.hero{
-background:linear-gradient(120deg,#061d4b,#164b9c);
-color:white;
-text-align:center;
-padding:85px 20px;
+.hero p {
+    margin-top: 12px;
+    font-size: 15px;
 }
 
-.hero h1{
-font-size:42px;
-margin-bottom:12px;
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 45px 20px;
 }
 
-.hero span{
-color:#e9b949;
+.section-title {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    color: #142440;
+    margin-bottom: 30px;
 }
 
-.hero p{
-color:#dce7f9;
+.section-title::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 3px;
+    background: #c6a96b;
+    margin: 12px auto;
 }
 
-.container{
-max-width:1100px;
-margin:auto;
-padding:65px 20px;
+.about {
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    line-height: 1.9;
+    text-align: center;
+    margin-bottom: 40px;
 }
 
-.title{
-text-align:center;
-margin-bottom:40px;
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
 }
 
-.title small{
-color:#bd8a20;
-letter-spacing:3px;
-font-weight:bold;
+.card {
+    background: white;
+    padding: 28px 20px;
+    text-align: center;
+    border-radius: 14px;
+    border-bottom: 4px solid #c6a96b;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    transition: 0.3s;
 }
 
-.title h2{
-font-size:32px;
-color:#092c70;
-margin-top:8px;
+.card:hover {
+    transform: translateY(-6px);
 }
 
-.about{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:35px;
-align-items:center;
+.card .icon {
+    font-size: 35px;
+    margin-bottom: 12px;
 }
 
-.about-box{
-background:linear-gradient(145deg,#092c70,#1b559e);
-color:white;
-padding:45px 20px;
-text-align:center;
-border-radius:12px;
+.card h3 {
+    color: #172b4d;
+    margin-bottom: 10px;
 }
 
-.about-box h2{
-font-size:65px;
-color:#e9b949;
+.card p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.7;
 }
 
-.about-text h2{
-color:#092c70;
-margin-bottom:15px;
+footer {
+    background: #101d35;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    border-top: 3px solid #c6a96b;
+    font-size: 13px;
 }
 
-.about-text p{
-color:#66758a;
-margin-bottom:12px;
+footer span {
+    color: #e4cc95;
 }
 
-.classes{
-background:white;
-}
-
-.class-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:20px;
-}
-
-.card{
-background:white;
-padding:28px 20px;
-border-radius:10px;
-text-align:center;
-box-shadow:0 5px 20px #0000000d;
-border-bottom:3px solid #e9b949;
-transition:.3s;
-}
-
-.card:hover{
-transform:translateY(-7px);
-}
-
-.card .icon{
-font-size:38px;
-margin-bottom:12px;
-}
-
-.card h3{
-color:#092c70;
-margin-bottom:8px;
-}
-
-.card p{
-font-size:14px;
-color:#718096;
-}
-
-.owner{
-background:#092c70;
-color:white;
-text-align:center;
-padding:60px 20px;
-}
-
-.owner h2{
-color:#e9b949;
-font-size:30px;
-}
-
-.owner p{
-margin-top:10px;
-color:#dce7f9;
-}
-
-.transport-grid{
-display:grid;
-grid-template-columns:repeat(2,1fr);
-gap:25px;
-max-width:750px;
-margin:auto;
-}
-
-.transport-card{
-background:white;
-text-align:center;
-padding:35px;
-border-radius:12px;
-box-shadow:0 5px 20px #00000010;
-}
-
-.transport-card h2{
-font-size:48px;
-color:#092c70;
-}
-
-.transport-card p{
-font-weight:bold;
-}
-
-footer{
-background:#061a3c;
-color:white;
-text-align:center;
-padding:35px 15px;
-}
-
-footer h2{
-color:#e9b949;
-}
-
-footer p{
-color:#c5d2e6;
-font-size:14px;
-}
-
-@media(max-width:750px){
-
-header{
-flex-direction:column;
-gap:15px;
-}
-
-nav{
-flex-wrap:wrap;
-justify-content:center;
-gap:12px;
-}
-
-.about{
-grid-template-columns:1fr;
-}
-
-.class-grid{
-grid-template-columns:repeat(2,1fr);
-}
-
-.hero h1{
-font-size:32px;
-}
-}
-
-@media(max-width:480px){
-
-.class-grid,.transport-grid{
-grid-template-columns:1fr;
-}
-
+@media(max-width:600px) {
+    .logo { font-size: 29px; }
+    .hero h1 { font-size: 29px; }
+    nav a { margin: 7px; font-size: 12px; }
 }
 </style>
 </head>
@@ -284,202 +171,100 @@ grid-template-columns:1fr;
 <body>
 
 <header>
-
-<div class="logo">
-<div class="logo-icon">ICA</div>
-<div>
-<h2>INDIAN CHILDREN'S ACADEMY</h2>
-<p>LEARN • GROW • SUCCEED</p>
-</div>
-</div>
-
-<nav>
-<a href="index.html">HOME</a>
-<a href="school.html" class="active">SCHOOL INFORMATION</a>
-<a href="events.html">EVENTS</a>
-<a href="contact.html">CONTACT US</a>
-</nav>
-
+    <div class="logo">ICA</div>
+    <h2>INDIAN CHILDREN'S ACADEMY</h2>
+    <p>LEARNING • GROWING • SUCCEEDING</p>
 </header>
 
+<nav>
+    <a href="index.html">HOME</a>
+    <a href="school.html">SCHOOL INFORMATION</a>
+    <a href="events.html">EVENTS</a>
+    <a href="contact.html">CONTACT US</a>
+</nav>
+
 <section class="hero">
-
-<h1>School <span>Information</span></h1>
-
-<p>Discover Indian Children's Academy, Lal Kuan, Ghaziabad</p>
-
+    <h1>About Our School</h1>
+    <p>Discover Indian Children's Academy</p>
 </section>
 
-<section class="container">
+<main class="container">
 
-<div class="title">
-<small>ABOUT ICA</small>
-<h2>Welcome To Our School</h2>
-</div>
+    <h2 class="section-title">Welcome to ICA</h2>
 
-<div class="about">
+    <div class="about">
+        <p>
+            Welcome to <strong>Indian Children's Academy</strong>,
+            located in Lal Kuan, Ghaziabad, Uttar Pradesh.
+            Our school provides education from Nursery to Class 12.
+            We aim to provide students with a supportive learning
+            environment and opportunities to develop their knowledge
+            and skills.
+        </p>
+    </div>
 
-<div class="about-box">
-<h2>ICA</h2>
-<h2 style="font-size:23px;color:white">
-INDIAN CHILDREN'S ACADEMY
-</h2>
-<p>Learn • Grow • Succeed</p>
-</div>
+    <h2 class="section-title">School Information</h2>
 
-<div class="about-text">
+    <div class="cards">
 
-<h2>About Indian Children's Academy</h2>
+        <div class="card">
+            <div class="icon">📚</div>
+            <h3>Classes</h3>
+            <p>Nursery to Class 12</p>
+        </div>
 
-<p>
-Indian Children's Academy (ICA) is located at
-Lal Kuan, Ghaziabad, Uttar Pradesh.
-</p>
+        <div class="card">
+            <div class="icon">👨‍💼</div>
+            <h3>Owner</h3>
+            <p>Mukesh Sharma</p>
+        </div>
 
-<p>
-The school provides education from Nursery
-to Class XII and aims to encourage students
-towards knowledge, creativity and personal growth.
-</p>
+        <div class="card">
+            <div class="icon">🚌</div>
+            <h3>Transport</h3>
+            <p>3 School Buses and 5 Vans</p>
+        </div>
 
-<p>
-Our focus is on creating a supportive
-environment for learning and development.
-</p>
+        <div class="card">
+            <div class="icon">📍</div>
+            <h3>Location</h3>
+            <p>Lal Kuan, Ghaziabad, Uttar Pradesh</p>
+        </div>
 
-</div>
+    </div>
 
-</div>
-</section>
+    <br><br>
 
-<section class="classes">
+    <h2 class="section-title">Our Facilities</h2>
 
-<div class="container">
+    <div class="cards">
 
-<div class="title">
-<small>ACADEMIC PROGRAMME</small>
-<h2>Classes & Education</h2>
-<p>Educational journey from Nursery to Class XII.</p>
-</div>
+        <div class="card">
+            <div class="icon">💻</div>
+            <h3>Computer Lab</h3>
+            <p>Computer learning facilities for students.</p>
+        </div>
 
-<div class="class-grid">
+        <div class="card">
+            <div class="icon">🔬</div>
+            <h3>Science Labs</h3>
+            <p>Facilities for science learning and activities.</p>
+        </div>
 
-<div class="card">
-<div class="icon">🧸</div>
-<h3>Nursery</h3>
-<p>Early childhood learning.</p>
-</div>
+        <div class="card">
+            <div class="icon">🖥️</div>
+            <h3>ICT Labs</h3>
+            <p>Technology-supported learning facilities.</p>
+        </div>
 
-<div class="card">
-<div class="icon">📚</div>
-<h3>Primary Education</h3>
-<p>Building strong learning foundations.</p>
-</div>
+    </div>
 
-<div class="card">
-<div class="icon">🎓</div>
-<h3>Secondary Education</h3>
-<p>Developing academic knowledge.</p>
-</div>
-
-<div class="card">
-<div class="icon">🏆</div>
-<h3>Senior Secondary</h3>
-<p>Education up to Class XII.</p>
-</div>
-
-</div>
-</div>
-</section>
-
-<section class="container">
-
-<div class="title">
-<small>LEARNING RESOURCES</small>
-<h2>Our Laboratories</h2>
-<p>Supporting practical learning and technology education.</p>
-</div>
-
-<div class="class-grid">
-
-<div class="card">
-<div class="icon">💻</div>
-<h3>Computer Lab</h3>
-<p>A dedicated space for computer education and digital learning.</p>
-</div>
-
-<div class="card">
-<div class="icon">🔬</div>
-<h3>Science Labs</h3>
-<p>Laboratory facilities supporting science education and practical learning.</p>
-</div>
-
-<div class="card">
-<div class="icon">🖥️</div>
-<h3>ICT Labs</h3>
-<p>Facilities supporting information and communication technology learning.</p>
-</div>
-
-</div>
-
-</section>
-
-<section class="owner">
-
-<h2>School Management</h2>
-
-<p style="font-size:35px;margin-top:20px">👨‍💼</p>
-
-<h2>Mr. Mukesh Sharma</h2>
-
-<p>School Owner</p>
-
-<p>
-Indian Children's Academy<br>
-Lal Kuan, Ghaziabad, Uttar Pradesh
-</p>
-
-</section>
-
-<section class="container">
-
-<div class="title">
-<small>TRANSPORT FACILITY</small>
-<h2>School Transportation</h2>
-<p>Transport resources available at ICA.</p>
-</div>
-
-<div class="transport-grid">
-
-<div class="transport-card">
-<div style="font-size:45px">🚌</div>
-<h2>03</h2>
-<p>School Buses</p>
-</div>
-
-<div class="transport-card">
-<div style="font-size:45px">🚐</div>
-<h2>05</h2>
-<p>School Vans</p>
-</div>
-
-</div>
-
-</section>
+</main>
 
 <footer>
-
-<h2>INDIAN CHILDREN'S ACADEMY</h2>
-
-<p>Learn • Grow • Succeed</p>
-
-<p>Lal Kuan, Ghaziabad, Uttar Pradesh</p>
-
-<p style="margin-top:15px">
-© 2026 Indian Children's Academy. All Rights Reserved.
-</p>
-
+    <p>© 2026 <span>Indian Children's Academy</span>. All Rights Reserved.</p>
+    <p>Lal Kuan, Ghaziabad, Uttar Pradesh</p>
 </footer>
 
 </body>
-</html> 
+</html>
