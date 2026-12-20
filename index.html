@@ -1,54 +1,488 @@
 <!DOCTYPE html>
 <html lang="en">
-<head> <meta name="google-site-verification" content="YCQFGLltsSxqOyWlN4YZHU3jmGlYmfZeZ1Y3hdSDj1k" />
+<head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#090710">
-<title>ELITE ESPORTS | AKSH XD</title>
+<meta name="description" content="Indian Children's Academy (ICA), Lal Kuan, Ghaziabad, Uttar Pradesh.">
+<title>Indian Children's Academy | ICA</title>
 
 <style>
-*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-body{background:#090710;color:#fff;font-family:Arial,sans-serif}
-header{position:sticky;top:0;z-index:99;background:#100b1c;border-bottom:1px solid #44245e;padding:15px 6%}
-.owner{text-align:center;color:#c084fc;font-weight:bold;letter-spacing:3px;font-size:13px;margin-bottom:12px}
-.nav{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
-.logo{font-size:23px;font-weight:900;color:#d8b4fe;letter-spacing:2px}
-nav{display:flex;gap:17px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-size:12px}
-nav a:hover{color:#c084fc}
-.hero{text-align:center;padding:110px 20px 100px;background:radial-gradient(ellipse at center,#4b1975,#1a0d2a 45%,#090710 80%)}
-.tag{display:inline-block;padding:9px 20px;border:1px solid #c084fc;border-radius:30px;color:#e9d5ff;font-size:12px;letter-spacing:2px}
-.hero h1{font-size:clamp(42px,9vw,85px);margin:25px 0;text-shadow:0 0 25px #a855f7;animation:glow 2s infinite alternate}
-.hero h1 span{color:#c084fc}
-@keyframes glow{from{text-shadow:0 0 10px #9333ea}to{text-shadow:0 0 35px #d8b4fe}}
-.hero p{max-width:550px;margin:auto;color:#c5b9d0;line-height:1.8}
-.btn{display:inline-block;margin:22px 5px 0;padding:14px 25px;background:#9333ea;border-radius:8px;color:white;text-decoration:none;font-weight:bold;transition:.3s}
-.btn:hover{background:#bd75ff;transform:translateY(-4px)}
-.outline{background:transparent;border:1px solid #a855f7}
-section{padding:75px 7%;text-align:center}
-.heading{font-size:32px;margin-bottom:12px}
-.heading span{color:#c084fc}
-.sub{color:#a89bb6;margin-bottom:35px;line-height:1.7}
-.banner{max-width:1000px;margin:auto;padding:35px 20px;background:linear-gradient(130deg,#29133f,#120d20);border:1px solid #542d70;border-radius:16px}
-.banner h2{font-size:30px;color:#d8b4fe;margin-bottom:15px}
-.stats,.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1000px;margin:auto}
-.card{background:#151020;border:1px solid #39244e;border-radius:13px;padding:28px 15px;transition:.3s}
-.card:hover{transform:translateY(-7px);border-color:#c084fc;box-shadow:0 0 20px #9333ea55}
-.card h3{color:#d8b4fe;margin:14px 0}
-.card p{color:#a89bb6;font-size:14px;line-height:1.7}
-.icon{font-size:42px}
-.number{font-size:30px;color:#c084fc;font-weight:bold;margin-bottom:10px}
-.status{display:inline-block;color:#d8b4fe;background:#35204a;padding:7px 14px;border-radius:20px;font-size:11px;margin-top:15px}
-.join{background:linear-gradient(120deg,#30134b,#100b1c);border-block:1px solid #512a70}
-footer{text-align:center;padding:30px 15px;color:#92879d;font-size:13px;line-height:2}
-@media(max-width:650px){
- header{padding:15px 10px}
- .nav{justify-content:center;flex-direction:column}
- nav{justify-content:center;gap:13px}
- nav a{font-size:11px}
- .stats,.cards{grid-template-columns:1fr}
- section{padding:55px 5%}
- .hero{padding:85px 15px}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',Arial,sans-serif;
+    scroll-behavior:smooth;
+}
+
+:root{
+    --blue:#092c70;
+    --blue2:#164b9c;
+    --gold:#e9b949;
+    --light:#f4f7fc;
+    --text:#263449;
+}
+
+body{
+    color:var(--text);
+    background:white;
+    line-height:1.7;
+}
+
+header{
+    background:white;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 3px 15px rgba(0,0,0,.09);
+}
+
+.topbar{
+    background:var(--blue);
+    color:white;
+    text-align:center;
+    padding:8px;
+    font-size:13px;
+}
+
+.navbar{
+    max-width:1200px;
+    margin:auto;
+    padding:14px 20px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo-icon{
+    width:52px;
+    height:52px;
+    background:var(--blue);
+    color:var(--gold);
+    border:2px solid var(--gold);
+    border-radius:50%;
+    display:grid;
+    place-items:center;
+    font-weight:900;
+    font-size:18px;
+}
+
+.logo h2{
+    color:var(--blue);
+    font-size:17px;
+    line-height:1.3;
+}
+
+.logo span{
+    font-size:11px;
+    letter-spacing:2px;
+    color:#777;
+}
+
+nav{
+    display:flex;
+    align-items:center;
+    gap:22px;
+}
+
+nav a{
+    text-decoration:none;
+    color:var(--blue);
+    font-weight:600;
+    font-size:14px;
+}
+
+nav a:hover{
+    color:#c18b1c;
+}
+
+.menu-btn{
+    display:none;
+    font-size:28px;
+    border:0;
+    background:none;
+    color:var(--blue);
+    cursor:pointer;
+}
+
+.hero{
+    min-height:590px;
+    background:linear-gradient(120deg,#061d4b,#123f86,#1d5ca9);
+    display:flex;
+    align-items:center;
+    position:relative;
+    overflow:hidden;
+    color:white;
+}
+
+.hero:before{
+    content:"";
+    position:absolute;
+    width:500px;
+    height:500px;
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:50%;
+    right:-100px;
+    top:40px;
+    box-shadow:0 0 0 45px rgba(255,255,255,.03),
+               0 0 0 90px rgba(255,255,255,.03);
+}
+
+.hero-content{
+    max-width:1200px;
+    width:100%;
+    margin:auto;
+    padding:80px 25px;
+    position:relative;
+    z-index:2;
+}
+
+.hero-label{
+    display:inline-block;
+    border:1px solid var(--gold);
+    color:var(--gold);
+    padding:7px 17px;
+    border-radius:30px;
+    letter-spacing:2px;
+    font-size:12px;
+    margin-bottom:22px;
+}
+
+.hero h1{
+    font-size:clamp(35px,6vw,65px);
+    line-height:1.15;
+    max-width:750px;
+    margin-bottom:22px;
+}
+
+.hero h1 span{
+    color:var(--gold);
+}
+
+.hero p{
+    max-width:650px;
+    font-size:17px;
+    color:#e0e9fa;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    background:var(--gold);
+    color:#09234f;
+    padding:13px 28px;
+    text-decoration:none;
+    font-weight:700;
+    border-radius:5px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:white;
+    transform:translateY(-3px);
+}
+
+.btn-outline{
+    background:transparent;
+    border:1px solid white;
+    color:white;
+    margin-left:10px;
+}
+
+section{
+    padding:85px 20px;
+}
+
+.container{
+    max-width:1150px;
+    margin:auto;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:45px;
+}
+
+.section-title small{
+    color:#bd8a20;
+    letter-spacing:3px;
+    font-weight:700;
+}
+
+.section-title h2{
+    color:var(--blue);
+    font-size:35px;
+    margin-top:8px;
+}
+
+.section-title p{
+    color:#718096;
+    margin-top:8px;
+}
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:45px;
+    align-items:center;
+}
+
+.about-box{
+    background:linear-gradient(145deg,#092c70,#1b559e);
+    border-radius:12px;
+    min-height:300px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.about-box h3{
+    font-size:65px;
+    color:var(--gold);
+}
+
+.about-text h3{
+    font-size:28px;
+    color:var(--blue);
+    margin-bottom:15px;
+}
+
+.about-text p{
+    color:#66758a;
+    margin-bottom:15px;
+}
+
+.light{
+    background:var(--light);
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px 24px;
+    border-radius:10px;
+    box-shadow:0 5px 25px rgba(0,0,0,.06);
+    transition:.3s;
+    border-bottom:3px solid transparent;
+}
+
+.card:hover{
+    transform:translateY(-7px);
+    border-color:var(--gold);
+}
+
+.card .icon{
+    font-size:35px;
+    margin-bottom:15px;
+}
+
+.card h3{
+    color:var(--blue);
+    margin-bottom:10px;
+    font-size:20px;
+}
+
+.card p{
+    color:#718096;
+    font-size:14px;
+}
+
+.owner{
+    background:var(--blue);
+    color:white;
+    text-align:center;
+}
+
+.owner .section-title h2{
+    color:white;
+}
+
+.owner-box{
+    max-width:700px;
+    margin:auto;
+    padding:35px;
+    border:1px solid rgba(255,255,255,.2);
+    border-radius:12px;
+}
+
+.owner-box h3{
+    color:var(--gold);
+    font-size:29px;
+}
+
+.owner-box p{
+    margin-top:12px;
+    color:#dce7f9;
+}
+
+.transport{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+    max-width:750px;
+    margin:auto;
+}
+
+.transport-box{
+    background:white;
+    padding:35px;
+    text-align:center;
+    border-radius:12px;
+    box-shadow:0 5px 25px rgba(0,0,0,.07);
+}
+
+.transport-box h3{
+    color:var(--blue);
+    font-size:48px;
+}
+
+.transport-box p{
+    color:#718096;
+    font-weight:600;
+}
+
+.admission{
+    background:linear-gradient(120deg,#092c70,#1c559b);
+    color:white;
+    text-align:center;
+}
+
+.admission h2{
+    font-size:34px;
+    margin-bottom:12px;
+}
+
+.admission p{
+    margin-bottom:25px;
+    color:#dce7f9;
+}
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+}
+
+.contact-info,.form-box{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 25px rgba(0,0,0,.07);
+}
+
+.contact-info h3,.form-box h3{
+    color:var(--blue);
+    margin-bottom:20px;
+}
+
+.contact-item{
+    padding:13px 0;
+    border-bottom:1px solid #eee;
+}
+
+.contact-item strong{
+    color:var(--blue);
+    display:block;
+}
+
+input,textarea,select{
+    width:100%;
+    padding:13px;
+    margin-bottom:15px;
+    border:1px solid #dce2eb;
+    border-radius:5px;
+    font-size:14px;
+    outline:none;
+}
+
+input:focus,textarea:focus,select:focus{
+    border-color:var(--blue2);
+}
+
+button.submit{
+    width:100%;
+    border:0;
+    background:var(--blue);
+    color:white;
+    padding:14px;
+    border-radius:5px;
+    font-weight:700;
+    cursor:pointer;
+}
+
+footer{
+    background:#061a3c;
+    color:white;
+    padding:45px 20px 15px;
+    text-align:center;
+}
+
+footer h2{
+    color:var(--gold);
+    margin-bottom:10px;
+}
+
+footer p{
+    color:#b9c8df;
+    font-size:14px;
+}
+
+.copyright{
+    border-top:1px solid #ffffff20;
+    margin-top:30px;
+    padding-top:18px;
+    font-size:12px;
+}
+
+@media(max-width:850px){
+    .menu-btn{display:block;}
+
+    nav{
+        display:none;
+        position:absolute;
+        top:100%;
+        left:0;
+        width:100%;
+        background:white;
+        flex-direction:column;
+        padding:25px;
+        box-shadow:0 8px 15px rgba(0,0,0,.1);
+        gap:20px;
+    }
+
+    nav.active{display:flex;}
+
+    .about-grid,.contact-grid{
+        grid-template-columns:1fr;
+    }
+
+    .cards{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .hero{min-height:520px;}
+}
+
+@media(max-width:550px){
+    .cards{grid-template-columns:1fr;}
+    .transport{grid-template-columns:1fr;}
+    .hero h1{font-size:39px;}
+    .section-title h2{font-size:28px;}
+    .btn-outline{margin:12px 0 0;}
 }
 </style>
 </head>
@@ -56,142 +490,334 @@ footer{text-align:center;padding:30px 15px;color:#92879d;font-size:13px;line-hei
 <body>
 
 <header>
-<div class="owner">OWNER : AKSH XD</div>
-<div class="nav">
-<div class="logo">ELITE ESPORTS</div>
-<nav>
-<a href="#home">HOME</a>
-<a href="#about">ABOUT</a>
-<a href="#games">GAMES</a>
-<a href="#players">PLAYERS</a>
-<a href="#tournaments">EVENTS</a>
-<a href="#join">JOIN</a>
+<div class="topbar">
+INDIAN CHILDREN'S ACADEMY | LAL KUAN, GHAZIABAD
+</div>
+
+<div class="navbar">
+<div class="logo">
+<div class="logo-icon">ICA</div>
+<div>
+<h2>INDIAN CHILDREN'S<br>ACADEMY</h2>
+<span>LEARN • GROW • SUCCEED</span>
+</div>
+</div>
+
+<button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+<nav id="navigation">
+<a href="#home">Home</a>
+<a href="#about">About Us</a>
+<a href="#academics">Academics</a>
+<a href="#transport">Transport</a>
+<a href="#admission">Admissions</a>
+<a href="#contact">Contact</a>
 </nav>
 </div>
 </header>
 
-<main>
+<!-- HOME -->
 
-<div class="hero" id="home">
-<div class="tag">OFFICIAL ESPORTS COMMUNITY</div>
-<h1>ELITE <span>ESPORTS</span></h1>
+<section class="hero" id="home">
+<div class="hero-content">
+
+<div class="hero-label">WELCOME TO ICA</div>
+
+<h1>Building Bright<br>
+<span>Futures Together.</span></h1>
+
 <p>
-Welcome to ELITE ESPORTS.
-A place for passionate gamers, competitive players
-and a community built on skill, respect and teamwork.
+Welcome to Indian Children's Academy, Lal Kuan,
+Ghaziabad. A place dedicated to learning,
+personal development and a brighter future.
 </p>
-<a href="#games" class="btn">EXPLORE NOW</a>
-<a href="#join" class="btn outline">JOIN OUR COMMUNITY</a>
+
+<a href="#about" class="btn">Discover Our School</a>
+<a href="#contact" class="btn btn-outline">Contact Us</a>
+
 </div>
+</section>
+
+<!-- ABOUT -->
 
 <section id="about">
-<h2 class="heading">ABOUT <span>US</span></h2>
-<p class="sub">One Team. One Dream. Unlimited Potential.</p>
-<div class="banner">
-<h2>WE ARE ELITE ESPORTS</h2>
-<p>Gaming is our passion. Teamwork is our strength.
-We believe in improving skills, building friendships
-and creating an amazing gaming community.</p>
-</div>
-</section>
+<div class="container">
 
-<section id="games">
-<h2 class="heading">OUR <span>GAMES</span></h2>
-<p class="sub">Choose your battlefield.</p>
-<div class="cards">
-<div class="card">
-<div class="icon">🎮</div>
-<h3>RP GRAND</h3>
-<p>Enter the roleplay world and experience the adventure.</p>
-<span class="status">GAME COMMUNITY</span>
+<div class="section-title">
+<small>WHO WE ARE</small>
+<h2>About Our School</h2>
+<p>Discover Indian Children's Academy</p>
 </div>
-<div class="card">
-<div class="icon">🔥</div>
-<h3>FREE FIRE</h3>
-<p>Battle, compete and improve your gameplay.</p>
-<span class="status">BATTLE ARENA</span>
-</div>
-<div class="card">
-<div class="icon">🏆</div>
-<h3>ESPORTS</h3>
-<p>Competitive gaming and exciting challenges.</p>
-<span class="status">COMPETITIVE</span>
-</div>
-</div>
-</section>
 
-<section id="players">
-<h2 class="heading">OUR <span>PLAYERS</span></h2>
-<p class="sub">Meet the people behind the team.</p>
-<div class="cards">
-<div class="card">
-<div class="icon">👑</div>
-<h3>AKSH XD</h3>
-<p>Founder & Owner</p>
-<span class="status">OWNER</span>
+<div class="about-grid">
+
+<div class="about-box">
+<div>
+<h3>ICA</h3>
+<h2>INDIAN CHILDREN'S ACADEMY</h2>
+<p>Learn • Grow • Succeed</p>
 </div>
-<div class="card">
-<div class="icon">⚔️</div>
-<h3>CO-LEADER</h3>
-<p>Team Management</p>
-<span class="status">CO-LEADER</span>
 </div>
-<div class="card">
-<div class="icon">🛡️</div>
-<h3>TEAM MEMBERS</h3>
-<p>Our gaming family.</p>
-<span class="status">PLAYERS</span>
+
+<div class="about-text">
+<h3>Welcome to Indian Children's Academy</h3>
+
+<p>
+Indian Children's Academy (ICA) is located
+at Lal Kuan, Ghaziabad, Uttar Pradesh.
+</p>
+
+<p>
+Our aim is to provide students with a positive
+learning environment that encourages knowledge,
+confidence, creativity and personal growth.
+</p>
+
+<p>
+We believe that every child deserves opportunities
+to learn, explore and build a promising future.
+</p>
+
+</div>
 </div>
 </div>
 </section>
 
-<section id="tournaments">
-<h2 class="heading">OUR <span>TOURNAMENTS</span></h2>
-<p class="sub">Competitive spirit starts here.</p>
-<div class="cards">
-<div class="card">
-<div class="icon">🏆</div>
-<h3>FREE FIRE</h3>
-<p>Team battles and competitive matches.</p>
-<span class="status">UPCOMING EVENTS</span>
+<!-- ACADEMICS -->
+
+<section class="light" id="academics">
+<div class="container">
+
+<div class="section-title">
+<small>LEARNING & DEVELOPMENT</small>
+<h2>Our Educational Approach</h2>
+<p>Encouraging curiosity, knowledge and growth.</p>
 </div>
+
+<div class="cards">
+
+<div class="card">
+<div class="icon">📚</div>
+<h3>Quality Learning</h3>
+<p>Encouraging students to develop knowledge
+and a strong interest in learning.</p>
+</div>
+
+<div class="card">
+<div class="icon">💡</div>
+<h3>Creative Thinking</h3>
+<p>Promoting curiosity, creativity and
+problem-solving abilities.</p>
+</div>
+
+<div class="card">
+<div class="icon">🌟</div>
+<h3>Personal Growth</h3>
+<p>Supporting confidence, responsibility
+and positive development.</p>
+</div>
+
+<div class="card">
+<div class="icon">🤝</div>
+<h3>Teamwork</h3>
+<p>Encouraging cooperation, respect
+and communication.</p>
+</div>
+
 <div class="card">
 <div class="icon">🎯</div>
-<h3>RP GRAND</h3>
-<p>Community challenges and activities.</p>
-<span class="status">COMMUNITY EVENTS</span>
+<h3>Student Development</h3>
+<p>Supporting students in discovering
+their interests and abilities.</p>
 </div>
+
 <div class="card">
-<div class="icon">🥇</div>
-<h3>CHAMPIONSHIP</h3>
-<p>Show your skills and compete with others.</p>
-<span class="status">EVENTS</span>
+<div class="icon">🏆</div>
+<h3>Bright Future</h3>
+<p>Inspiring students to work towards
+their goals and ambitions.</p>
+</div>
+
 </div>
 </div>
 </section>
 
-<section class="join" id="join">
-  <h2 class="heading">CONNECT WITH <span>OWNER</span></h2>
-  <p class="sub">Connect with AKSH XD</p>
+<!-- OWNER -->
 
-  <a class="btn"
-     href="https://discord.com/users/aksh_xd"
-     target="_blank">DISCORD PROFILE</a>
+<section class="owner">
+<div class="container">
 
-  <a class="btn"
-     href="https://t.me/AKSH_TG"
-     target="_blank">TELEGRAM PROFILE</a>
+<div class="section-title">
+<small>OUR MANAGEMENT</small>
+<h2>School Leadership</h2>
+</div>
+
+<div class="owner-box">
+<div style="font-size:45px">👨‍💼</div>
+<h3>Mr. Mukesh Sharma</h3>
+<p>School Owner</p>
+<p>
+Committed to supporting the vision and
+development of Indian Children's Academy.
+</p>
+</div>
+
+</div>
 </section>
- 
 
-</main>
+<!-- TRANSPORT -->
+
+<section id="transport">
+<div class="container">
+
+<div class="section-title">
+<small>TRANSPORT FACILITY</small>
+<h2>Our School Transport</h2>
+<p>Transport resources available at ICA.</p>
+</div>
+
+<div class="transport">
+
+<div class="transport-box">
+<div style="font-size:40px">🚌</div>
+<h3>03</h3>
+<p>School Buses</p>
+</div>
+
+<div class="transport-box">
+<div style="font-size:40px">🚐</div>
+<h3>05</h3>
+<p>School Vans</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ADMISSION -->
+
+<section class="admission" id="admission">
+<div class="container">
+<h2>Admissions Enquiry</h2>
+<p>
+Interested in Indian Children's Academy?
+Get in touch with the school for admission-related information.
+</p>
+<a href="#contact" class="btn">Enquire Now</a>
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="light" id="contact">
+<div class="container">
+
+<div class="section-title">
+<small>GET IN TOUCH</small>
+<h2>Contact Our School</h2>
+<p>We welcome your enquiries.</p>
+</div>
+
+<div class="contact-grid">
+
+<div class="contact-info">
+<h3>School Information</h3>
+
+<div class="contact-item">
+<strong>🏫 School Name</strong>
+Indian Children's Academy (ICA)
+</div>
+
+<div class="contact-item">
+<strong>📍 Address</strong>
+Lal Kuan, Ghaziabad,
+Uttar Pradesh, India
+</div>
+
+<div class="contact-item">
+<strong>👨‍💼 School Owner</strong>
+Mr. Mukesh Sharma
+</div>
+
+<div class="contact-item">
+<strong>🚌 Transport</strong>
+3 Buses and 5 Vans
+</div>
+
+</div>
+
+<div class="form-box">
+<h3>Admission Enquiry</h3>
+
+<form id="enquiryForm">
+
+<input type="text" placeholder="Parent's Name" required>
+
+<input type="text" placeholder="Student's Name" required>
+
+<input type="tel" placeholder="Mobile Number" required>
+
+<select required>
+<option value="">Select Class</option>
+<option>Pre-Primary</option>
+<option>Primary</option>
+<option>Other</option>
+</select>
+
+<textarea rows="4" placeholder="Your Message"></textarea>
+
+<button type="submit" class="submit">
+Submit Enquiry
+</button>
+
+</form>
+
+<p style="font-size:12px;color:#888;margin-top:12px">
+Enquiry form is a demonstration. Online submissions
+will work after connecting an official school email
+or form service.
+</p>
+
+</div>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
 
 <footer>
-<strong>ELITE ESPORTS</strong><br>
-OWNER : AKSH XD<br>
-RISE ABOVE • PLAY ELITE<br>
-© 2026 ELITE ESPORTS. All Rights Reserved.
+<h2>INDIAN CHILDREN'S ACADEMY</h2>
+<p>Learn • Grow • Succeed</p>
+<p>Lal Kuan, Ghaziabad, Uttar Pradesh</p>
+
+<div class="copyright">
+© <span id="year"></span> Indian Children's Academy.
+All Rights Reserved.
+</div>
 </footer>
+
+<script>
+function toggleMenu(){
+    document.getElementById("navigation")
+    .classList.toggle("active");
+}
+
+document.querySelectorAll("nav a").forEach(link=>{
+    link.addEventListener("click",()=>{
+        document.getElementById("navigation")
+        .classList.remove("active");
+    });
+});
+
+document.getElementById("year").textContent =
+new Date().getFullYear();
+
+document.getElementById("enquiryForm")
+.addEventListener("submit",function(e){
+    e.preventDefault();
+    alert("Thank you! The enquiry form is currently a demo. Please contact the school directly.");
+});
+</script>
 
 </body>
 </html>
