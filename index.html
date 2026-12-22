@@ -1,429 +1,187 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Indian Children's Academy, Lal Kuan, Ghaziabad. Nursery to Class 12.">
-<title>Indian Children's Academy | ICA</title>
+<title>Indian Children's Academy | Home</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-:root {
-  --navy:#071b38;
-  --blue:#123c70;
-  --gold:#c6a96b;
-  --light:#f4f7fb;
-  --white:#fff;
-  --text:#263449;
-}
-
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:Poppins,sans-serif;color:var(--text);background:var(--light)}
-a{text-decoration:none;color:inherit}
-
-.topbar{
- background:var(--navy);color:#eee0bd;text-align:center;
- padding:9px;font-size:11px;letter-spacing:2px
-}
-
-header{
- background:white;padding:14px 6%;
- display:flex;justify-content:space-between;
- align-items:center;gap:15px;position:sticky;top:0;
- z-index:100;box-shadow:0 3px 15px #00000010
-}
-
-.logo-area{display:flex;align-items:center;gap:12px}
-.logo-area img{width:65px;height:65px;object-fit:contain}
-.logo-area h1{
- font-family:"Playfair Display",serif;
- font-size:clamp(15px,2.5vw,23px);color:var(--navy)
-}
-.logo-area p{font-size:9px;color:#a4874f;letter-spacing:2px}
-
-.menu-btn{
- display:none;border:0;background:none;font-size:28px;
- color:var(--navy);cursor:pointer
-}
-
-nav{background:var(--navy);text-align:center;padding:15px 8px}
-nav a{
- color:white;margin:0 15px;font-size:12px;
- font-weight:600;letter-spacing:1px;display:inline-block;
- transition:.3s
-}
-nav a:hover{color:var(--gold)}
-
-.hero{
- min-height:490px;display:flex;align-items:center;
- justify-content:center;text-align:center;color:white;
- padding:70px 20px;
- background:linear-gradient(120deg,#071b38ed,#123c70dc),
- url("school-front.jpg") center/cover no-repeat;
- border-bottom:5px solid var(--gold)
-}
-.hero-content{max-width:850px}
-.hero .small{
- color:#e8d5a5;letter-spacing:4px;font-size:12px;
- font-weight:600;margin-bottom:20px
-}
-.hero h2{
- font-family:"Playfair Display",serif;
- font-size:clamp(34px,6vw,58px);line-height:1.2
-}
-.hero p{max-width:650px;margin:20px auto;color:#edf1f8;font-size:14px}
-.btn{
- display:inline-block;padding:13px 23px;margin:8px;
- border-radius:5px;font-size:12px;font-weight:700;
- transition:.3s
-}
-.btn-gold{background:var(--gold);color:var(--navy)}
-.btn-outline{border:1px solid white;color:white}
-.btn:hover{transform:translateY(-4px)}
-
-.container{max-width:1150px;margin:auto;padding:65px 22px}
-.heading{text-align:center;margin-bottom:35px}
-.heading h2{
- font-family:"Playfair Display",serif;
- font-size:clamp(27px,4vw,36px);color:var(--navy)
-}
-.heading span{
- display:block;width:65px;height:3px;background:var(--gold);
- margin:13px auto
-}
-.heading p{font-size:13px;color:#777}
-
-.about{
- display:grid;grid-template-columns:1fr 1fr;
- gap:35px;align-items:center
-}
-.about img{
- width:100%;height:340px;object-fit:cover;
- border-radius:12px;box-shadow:0 8px 25px #00000018
-}
-.about h3{font-size:24px;color:var(--navy);margin-bottom:14px}
-.about p{font-size:14px;line-height:1.9;color:#606b79}
-
-.stats{
- background:var(--navy);color:white;padding:38px 15px;
- display:grid;grid-template-columns:repeat(3,1fr);
- text-align:center;gap:15px
-}
-.stats h3{font-size:30px;color:var(--gold)}
-.stats p{font-size:12px}
-
-.cards{
- display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
- gap:20px
-}
-.card{
- background:white;padding:27px 20px;text-align:center;
- border-radius:12px;border-bottom:4px solid var(--gold);
- box-shadow:0 5px 20px #00000008;transition:.3s
-}
-.card:hover{transform:translateY(-7px);box-shadow:0 10px 25px #00000015}
-.card .icon{font-size:38px;margin-bottom:12px}
-.card h3{color:var(--navy);font-size:17px;margin-bottom:9px}
-.card p{font-size:13px;color:#707070;line-height:1.8}
-
-.gallery{
- display:grid;grid-template-columns:repeat(3,1fr);gap:18px
-}
-.gallery-item{
- background:white;border-radius:12px;overflow:hidden;
- box-shadow:0 5px 18px #00000010
-}
-.gallery-item img{
- width:100%;height:230px;object-fit:cover;
- display:block;transition:.4s;cursor:pointer
-}
-.gallery-item img:hover{transform:scale(1.04)}
-.gallery-item h3{padding:13px;color:var(--navy);font-size:14px}
-
-.events{
- background:#ece8df;
-}
-.event-grid{
- display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
- gap:20px
-}
-.event{
- background:white;border-radius:12px;overflow:hidden
-}
-.event img{width:100%;height:200px;object-fit:cover}
-.event h3{padding:15px 15px 5px;color:var(--navy);font-size:16px}
-.event p{padding:0 15px 18px;font-size:13px;color:#777}
-
-.contact-grid{
- display:grid;grid-template-columns:repeat(2,1fr);gap:20px
-}
-.contact-box{
- background:white;padding:27px;border-radius:12px;
- border-left:4px solid var(--gold)
-}
-.contact-box h3{color:var(--navy);margin-bottom:10px}
-.contact-box p{font-size:13px;color:#666;line-height:1.9}
-
-footer{
- background:#07152c;color:white;text-align:center;
- padding:30px 15px;border-top:4px solid var(--gold);
- font-size:12px
-}
-footer strong{color:var(--gold)}
-footer p+p{margin-top:8px;color:#c7cfdb}
-
-.lightbox{
- display:none;position:fixed;inset:0;z-index:500;
- background:#000e;align-items:center;justify-content:center;padding:20px
-}
-.lightbox img{max-width:95%;max-height:85vh;object-fit:contain}
-.lightbox button{
- position:absolute;right:22px;top:15px;background:none;
- border:0;color:white;font-size:40px;cursor:pointer
-}
-
-@media(max-width:700px){
- header{padding:12px 4%}
- .logo-area img{width:52px;height:52px}
- .logo-area p{font-size:7px;letter-spacing:1px}
- .menu-btn{display:block}
- nav{display:none;padding:8px}
- nav.open{display:block}
- nav a{display:block;padding:12px;border-top:1px solid #ffffff20;margin:0}
- .hero{min-height:440px;padding:55px 18px}
- .container{padding:45px 17px}
- .about{grid-template-columns:1fr;gap:20px}
- .about img{height:250px}
- .gallery{grid-template-columns:repeat(2,1fr);gap:10px}
- .gallery-item img{height:155px}
- .gallery-item h3{font-size:11px;padding:10px}
- .stats{padding:28px 8px}
- .stats h3{font-size:23px}
- .stats p{font-size:10px}
- .contact-grid{grid-template-columns:1fr}
+body{font-family:'Poppins',sans-serif;color:#243047;background:#f7f9fc}
+a{text-decoration:none}
+.topbar{background:#071d49;color:white;text-align:center;padding:9px;font-size:12px;letter-spacing:2px}
+header{background:white;display:flex;align-items:center;justify-content:space-between;padding:14px 7%;box-shadow:0 3px 15px #00000010;position:sticky;top:0;z-index:10}
+.logo{display:flex;align-items:center;gap:12px}
+.logo img{width:55px;height:55px;object-fit:contain}
+.logo h2{font-family:'Playfair Display',serif;color:#09275c;font-size:21px}
+.logo small{color:#b58a37;font-size:10px;letter-spacing:2px}
+nav{display:flex;gap:25px;align-items:center}
+nav a{font-size:13px;font-weight:600;color:#152b50}
+nav a:hover,nav a.active{color:#b58a37}
+.menu{display:none;font-size:26px;background:none;border:0;color:#09275c}
+.hero{min-height:510px;background:linear-gradient(90deg,#061b43dd,#061b4366),url('school-front.jpg') center/cover;display:flex;align-items:center;padding:70px 9%;color:white}
+.hero-content{max-width:650px}
+.hero small{color:#e5c477;letter-spacing:3px;font-weight:600}
+.hero h1{font-family:'Playfair Display',serif;font-size:48px;line-height:1.2;margin:20px 0}
+.hero p{font-size:15px;line-height:1.9;color:#edf2fa}
+.btn{display:inline-block;margin-top:27px;background:#c29a4b;color:#071d49;padding:13px 25px;border-radius:4px;font-weight:700;font-size:13px}
+.btn:hover{background:white}
+section{padding:75px 8%}
+.heading{text-align:center;margin-bottom:40px}
+.heading small{color:#b58a37;letter-spacing:3px;font-weight:700}
+.heading h2{font-family:'Playfair Display',serif;color:#09275c;font-size:34px;margin-top:10px}
+.heading p{color:#68758b;font-size:14px;margin-top:10px}
+.welcome{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.welcome img{width:100%;height:350px;object-fit:cover;border-radius:8px}
+.welcome h2{font-family:'Playfair Display',serif;color:#09275c;font-size:32px;margin-bottom:18px}
+.welcome p{font-size:14px;line-height:2;color:#68758b}
+.features{background:#edf2f8}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:white;border-radius:8px;overflow:hidden;box-shadow:0 5px 20px #071d4910}
+.card img{width:100%;height:210px;object-fit:cover}
+.card-content{padding:22px}
+.card h3{font-family:'Playfair Display',serif;color:#09275c;margin-bottom:10px}
+.card p{font-size:13px;color:#68758b;line-height:1.8}
+.card a{display:inline-block;margin-top:15px;color:#a77c2f;font-size:13px;font-weight:700}
+.cta{background:#09275c;color:white;text-align:center;padding:60px 20px}
+.cta h2{font-family:'Playfair Display',serif;font-size:32px}
+.cta p{margin-top:12px;color:#dce5f4;font-size:14px}
+footer{background:#061735;color:#dce5f4;padding:35px 8%;text-align:center}
+footer img{width:55px;height:55px;object-fit:contain;margin-bottom:10px}
+footer p{font-size:12px;line-height:2;color:#b9c6d9}
+footer .copyright{border-top:1px solid #ffffff22;margin-top:20px;padding-top:18px}
+@media(max-width:800px){
+ header{padding:12px 5%}
+ .menu{display:block}
+ nav{display:none;position:absolute;top:80px;left:0;width:100%;background:white;padding:20px;flex-direction:column;gap:20px;box-shadow:0 8px 15px #0002}
+ nav.show{display:flex}
+ .hero{min-height:440px;padding:55px 7%}
+ .hero h1{font-size:36px}
+ section{padding:55px 7%}
+ .welcome{grid-template-columns:1fr}
+ .cards{grid-template-columns:1fr}
+ .heading h2{font-size:28px}
 }
 </style>
 </head>
 
 <body>
 
-<div class="topbar">
- LEARNING • GROWING • SUCCEEDING
-</div>
+<div class="topbar">LEARNING • GROWING • SUCCEEDING</div>
 
 <header>
- <div class="logo-area">
-  <img src="ica-logo.jpg" alt="ICA School Logo">
+ <div class="logo">
+  <img src="ica-logo.jpg" alt="ICA Logo">
   <div>
-   <h1>INDIAN CHILDREN'S ACADEMY</h1>
-   <p>LEARNING • GROWING • SUCCEEDING</p>
+   <h2>Indian Children's Academy</h2>
+   <small>KNOWLEDGE • VALUES • EXCELLENCE</small>
   </div>
  </div>
- <button class="menu-btn" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
+
+ <button class="menu" onclick="toggleMenu()">☰</button>
+
+ <nav id="nav">
+  <a href="index.html" class="active">HOME</a>
+  <a href="school.html">OUR SCHOOL</a>
+  <a href="events.html">EVENTS</a>
+  <a href="contact.html">CONTACT</a>
+ </nav>
 </header>
 
-<nav id="mainNav">
- <a href="#home" onclick="closeMenu()">HOME</a>
- <a href="#about" onclick="closeMenu()">ABOUT</a>
- <a href="#facilities" onclick="closeMenu()">FACILITIES</a>
- <a href="#gallery" onclick="closeMenu()">GALLERY</a>
- <a href="#events" onclick="closeMenu()">EVENTS</a>
- <a href="#contact" onclick="closeMenu()">CONTACT</a>
-</nav>
-
-<main>
-
-<section class="hero" id="home">
+<div class="hero">
  <div class="hero-content">
-  <div class="small">WELCOME TO ICA</div>
-  <h2>Indian Children's Academy</h2>
+  <small>WELCOME TO ICA</small>
+  <h1>Building Bright Futures Through Education</h1>
   <p>
-   A place where young minds discover their potential,
-   develop knowledge and build a bright future.
-   Education from Nursery to Class 12.
+   Welcome to Indian Children's Academy. A place where learning,
+   creativity and values come together to inspire young minds
+   and help students grow with confidence.
   </p>
-  <a href="#about" class="btn btn-gold">EXPLORE OUR SCHOOL</a>
-  <a href="#contact" class="btn btn-outline">CONTACT US</a>
+  <a href="school.html" class="btn">DISCOVER OUR SCHOOL →</a>
  </div>
-</section>
+</div>
 
-<section class="container" id="about">
- <div class="heading">
-  <h2>About Our School</h2>
-  <span></span>
-  <p>Discover the spirit of Indian Children's Academy</p>
- </div>
- <div class="about">
-  <img src="school-building.jpg" alt="Indian Children's Academy school building">
+<section>
+ <div class="welcome">
+  <img src="school-building.jpg" alt="School Building">
   <div>
-   <h3>Welcome to ICA</h3>
+   <small style="color:#b58a37;letter-spacing:3px;font-weight:700">A WARM WELCOME</small>
+   <h2>Welcome to Indian Children's Academy</h2>
    <p>
-    Indian Children's Academy, located in Lal Kuan,
-    Ghaziabad, Uttar Pradesh, is dedicated to providing
-    students with a positive and supportive learning environment.
+    Education is the foundation of a bright future. At Indian
+    Children's Academy, we believe in encouraging students to
+    learn, explore their talents and develop good values.
    </p>
    <p style="margin-top:12px">
-    We provide education from Nursery to Class 12.
-    Our aim is to encourage academic growth, creativity,
-    confidence and the overall development of every student.
+    Our aim is to create an environment where every child gets
+    the opportunity to grow, discover and move towards success.
    </p>
+   <a href="school.html" class="btn">KNOW MORE →</a>
   </div>
  </div>
 </section>
 
-<section class="stats">
- <div><h3>Nursery</h3><p>Early Learning</p></div>
- <div><h3>12th</h3><p>Senior Education</p></div>
- <div><h3>ICA</h3><p>Our School Community</p></div>
-</section>
-
-<section class="container" id="facilities">
+<section class="features">
  <div class="heading">
-  <h2>Our Facilities</h2>
-  <span></span>
-  <p>Supporting learning and creativity</p>
+  <small>EXPLORE ICA</small>
+  <h2>Discover Our School</h2>
+  <p>Explore the different aspects of life at Indian Children's Academy.</p>
  </div>
+
  <div class="cards">
   <div class="card">
-   <div class="icon">📚</div>
-   <h3>Quality Education</h3>
-   <p>Learning opportunities from Nursery to Class 12.</p>
-  </div>
-  <div class="card">
-   <div class="icon">🔬</div>
-   <h3>Science Projects</h3>
-   <p>Encouraging practical learning and scientific creativity.</p>
-  </div>
-  <div class="card">
-   <div class="icon">💻</div>
-   <h3>Computer Learning</h3>
-   <p>Building digital knowledge and technology skills.</p>
-  </div>
-  <div class="card">
-   <div class="icon">🎨</div>
-   <h3>Creative Activities</h3>
-   <p>Encouraging talent, imagination and confidence.</p>
-  </div>
- </div>
-</section>
-
-<section class="container" id="gallery">
- <div class="heading">
-  <h2>Life at Indian Children's Academy</h2>
-  <span></span>
-  <p>Memories, learning and achievements</p>
- </div>
- <div class="gallery">
-  <div class="gallery-item">
-   <img src="school-front.jpg" alt="School front" onclick="showImage(this.src)">
-   <h3>Our School Campus</h3>
-  </div>
-  <div class="gallery-item">
-   <img src="school-building.jpg" alt="School building" onclick="showImage(this.src)">
-   <h3>School Building</h3>
-  </div>
-  <div class="gallery-item">
-   <img src="student-achievement.jpg" alt="Student achievements" onclick="showImage(this.src)">
-   <h3>Student Achievements</h3>
-  </div>
-  <div class="gallery-item">
-   <img src="students-certificates.jpg" alt="Students with certificates" onclick="showImage(this.src)">
-   <h3>Certificates & Awards</h3>
-  </div>
-  <div class="gallery-item">
-   <img src="science-project.jpg" alt="Science project" onclick="showImage(this.src)">
-   <h3>Science Projects</h3>
-  </div>
-  <div class="gallery-item">
-   <img src="annual-function.jpg" alt="Annual function" onclick="showImage(this.src)">
-   <h3>Annual Function</h3>
-  </div>
- </div>
-</section>
-
-<section class="events" id="events">
- <div class="container">
-  <div class="heading">
-   <h2>Events & Activities</h2>
-   <span></span>
-   <p>Celebrating talent and creativity</p>
-  </div>
-  <div class="event-grid">
-   <div class="event">
-    <img src="exhibition-poster.jpg" alt="School exhibition">
-    <h3>School Exhibition</h3>
-    <p>Showcasing creativity, projects and student talent.</p>
+   <img src="student-achievement.jpg" alt="Student Achievement">
+   <div class="card-content">
+    <h3>Academic Journey</h3>
+    <p>Learning opportunities for students from Nursery to Class 12.</p>
+    <a href="school.html">EXPLORE SCHOOL →</a>
    </div>
-   <div class="event">
-    <img src="annual-function.jpg" alt="Annual function">
-    <h3>Annual Function</h3>
-    <p>Celebrating student performances and achievements.</p>
+  </div>
+
+  <div class="card">
+   <img src="science-project.jpg" alt="Science Project">
+   <div class="card-content">
+    <h3>Learning & Creativity</h3>
+    <p>Encouraging curiosity, creativity and learning beyond textbooks.</p>
+    <a href="school.html">LEARN MORE →</a>
    </div>
-   <div class="event">
-    <img src="science-project.jpg" alt="Science project">
-    <h3>Science Activities</h3>
-    <p>Exploring ideas through practical projects.</p>
+  </div>
+
+  <div class="card">
+   <img src="annual-function.jpg" alt="Annual Function">
+   <div class="card-content">
+    <h3>Events & Activities</h3>
+    <p>Discover memorable moments and activities from school life.</p>
+    <a href="events.html">VIEW EVENTS →</a>
    </div>
   </div>
  </div>
 </section>
 
-<section class="container" id="contact">
- <div class="heading">
-  <h2>Contact Us</h2>
-  <span></span>
-  <p>We welcome your enquiries</p>
- </div>
- <div class="contact-grid">
-  <div class="contact-box">
-   <h3>📍 School Address</h3>
-   <p>Indian Children's Academy<br>
-   Lal Kuan, Ghaziabad<br>
-   Uttar Pradesh, India</p>
-  </div>
-  <div class="contact-box">
-   <h3>🏫 School Information</h3>
-   <p>School: Indian Children's Academy<br>
-   Classes: Nursery to Class 12<br>
-   Location: Ghaziabad, Uttar Pradesh</p>
-  </div>
- </div>
+<section class="cta">
+ <h2>Every Child Has a Bright Future</h2>
+ <p>Explore our school and discover the world of learning at ICA.</p>
+ <a href="contact.html" class="btn">CONTACT US →</a>
 </section>
-
-</main>
 
 <footer>
- <p>© 2026 <strong>Indian Children's Academy</strong>. All Rights Reserved.</p>
+ <img src="ica-logo.jpg" alt="ICA Logo">
+ <h3>Indian Children's Academy</h3>
+ <p>Learning • Growing • Succeeding</p>
  <p>Lal Kuan, Ghaziabad, Uttar Pradesh, India</p>
- <p>LEARNING • GROWING • SUCCEEDING</p>
+ <div class="copyright">
+  © 2026 Indian Children's Academy. All Rights Reserved.
+ </div>
 </footer>
-
-<div class="lightbox" id="lightbox" onclick="hideImage()">
- <button aria-label="Close image" onclick="hideImage()">×</button>
- <img id="largeImage" alt="Enlarged school gallery image">
-</div>
 
 <script>
 function toggleMenu(){
- document.getElementById("mainNav").classList.toggle("open");
+ document.getElementById('nav').classList.toggle('show');
 }
-function closeMenu(){
- document.getElementById("mainNav").classList.remove("open");
-}
-function showImage(src){
- document.getElementById("largeImage").src=src;
- document.getElementById("lightbox").style.display="flex";
-}
-function hideImage(){
- document.getElementById("lightbox").style.display="none";
-}
-document.addEventListener("keydown",function(e){
- if(e.key==="Escape") hideImage();
-});
 </script>
 
 </body>
 </html>
-
