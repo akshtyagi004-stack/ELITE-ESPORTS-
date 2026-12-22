@@ -9,310 +9,178 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;background:#f7f9fc;color:#26344b}
+a{text-decoration:none}
+.topbar{background:#071d49;color:white;text-align:center;padding:9px;font-size:12px;letter-spacing:2px}
+header{background:white;display:flex;align-items:center;justify-content:space-between;padding:14px 7%;box-shadow:0 3px 15px #00000010;position:sticky;top:0;z-index:10}
+.logo{display:flex;align-items:center;gap:12px}
+.logo img{width:55px;height:55px;object-fit:contain}
+.logo h2{font-family:'Playfair Display',serif;color:#09275c;font-size:21px}
+.logo small{color:#b58a37;font-size:10px;letter-spacing:2px}
+nav{display:flex;gap:25px;align-items:center}
+nav a{font-size:13px;font-weight:600;color:#152b50}
+nav a:hover,nav a.active{color:#b58a37}
+.menu{display:none;font-size:26px;background:none;border:0;color:#09275c}
+.hero{background:linear-gradient(90deg,#061b43dd,#061b4366),url('annual-function.jpg') center/cover;min-height:340px;display:flex;align-items:center;padding:60px 9%;color:white}
+.hero h1{font-family:'Playfair Display',serif;font-size:46px}
+.hero p{margin-top:15px;font-size:14px;color:#edf2fa}
+section{padding:70px 8%}
+.heading{text-align:center;margin-bottom:40px}
+.heading small{color:#b58a37;letter-spacing:3px;font-weight:700}
+.heading h2{font-family:'Playfair Display',serif;color:#09275c;font-size:34px;margin-top:10px}
+.heading p{color:#68758b;font-size:14px;margin-top:10px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{background:white;border-radius:8px;overflow:hidden;box-shadow:0 5px 20px #071d4910}
+.card img{width:100%;height:270px;object-fit:cover}
+.content{padding:24px}
+.content h3{font-family:'Playfair Display',serif;color:#09275c;font-size:23px;margin-bottom:12px}
+.content p{font-size:13px;color:#68758b;line-height:1.9}
+.gallery{background:#edf2f8}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.gallery-grid img{width:100%;height:230px;object-fit:cover;border-radius:8px}
+.poster{max-width:650px;margin:auto;text-align:center}
+.poster img{width:100%;border-radius:8px;box-shadow:0 5px 20px #071d4920}
+.cta{background:#09275c;color:white;text-align:center;padding:55px 20px}
+.cta h2{font-family:'Playfair Display',serif;font-size:30px}
+.cta p{margin-top:12px;color:#dce5f4;font-size:14px}
+.btn{display:inline-block;margin-top:22px;background:#c29a4b;color:#071d49;padding:13px 25px;border-radius:4px;font-weight:700;font-size:13px}
+footer{background:#061735;color:#dce5f4;padding:35px 8%;text-align:center}
+footer img{width:55px;height:55px;object-fit:contain;margin-bottom:10px}
+footer p{font-size:12px;line-height:2;color:#b9c6d9}
+footer .copyright{border-top:1px solid #ffffff22;margin-top:20px;padding-top:18px}
+@media(max-width:800px){
+header{padding:12px 5%}
+.menu{display:block}
+nav{display:none;position:absolute;top:80px;left:0;width:100%;background:white;padding:20px;flex-direction:column;gap:20px}
+nav.show{display:flex}
+.hero{min-height:300px;padding:50px 7%}
+.hero h1{font-size:36px}
+section{padding:50px 7%}
+.cards{grid-template-columns:1fr}
+.gallery-grid{grid-template-columns:1fr 1fr}
+.heading h2{font-size:28px}
 }
-
-body {
-    font-family: 'Poppins', sans-serif;
-    background: #f7f5f0;
-    color: #17243b;
-}
-
-header {
-    background: #101d35;
-    color: white;
-    text-align: center;
-    padding: 35px 15px;
-    border-bottom: 4px solid #d6bd82;
-}
-
-.logo {
-    color: #e4cc95;
-    font-family: 'Playfair Display', serif;
-    font-size: 38px;
-    font-weight: bold;
-}
-
-header p {
-    margin-top: 8px;
-    letter-spacing: 2px;
-    font-size: 13px;
-}
-
-nav {
-    background: #172640;
-    padding: 16px 8px;
-    text-align: center;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 8px 13px;
-    font-size: 13px;
-    font-weight: 500;
-    display: inline-block;
-}
-
-nav a:hover {
-    color: #e4cc95;
-}
-
-.hero {
-    background: linear-gradient(135deg, #101d35, #263b5c);
-    color: white;
-    text-align: center;
-    padding: 65px 20px;
-}
-
-.hero h1 {
-    font-family: 'Playfair Display', serif;
-    font-size: 40px;
-    color: #e4cc95;
-}
-
-.hero p {
-    margin-top: 12px;
-    font-size: 15px;
-}
-
-.container {
-    max-width: 1100px;
-    margin: auto;
-    padding: 45px 20px;
-}
-
-.section-title {
-    text-align: center;
-    font-family: 'Playfair Display', serif;
-    font-size: 30px;
-    color: #142440;
-    margin-bottom: 30px;
-}
-
-.section-title::after {
-    content: "";
-    display: block;
-    width: 65px;
-    height: 3px;
-    background: #c6a96b;
-    margin: 12px auto;
-}
-
-.events {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 22px;
-}
-
-.event-card {
-    background: white;
-    border-radius: 14px;
-    overflow: hidden;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
-    border-bottom: 4px solid #c6a96b;
-    transition: 0.3s;
-}
-
-.event-card:hover {
-    transform: translateY(-7px);
-}
-
-.event-icon {
-    background: #172640;
-    color: #e4cc95;
-    text-align: center;
-    font-size: 48px;
-    padding: 30px 10px;
-}
-
-.event-content {
-    padding: 22px;
-    text-align: center;
-}
-
-.event-content h3 {
-    color: #172b4d;
-    margin-bottom: 10px;
-}
-
-.event-content p {
-    color: #666;
-    font-size: 14px;
-    line-height: 1.7;
-}
-
-.gallery {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 20px;
-    margin-top: 25px;
-}
-
-.gallery-box {
-    min-height: 180px;
-    background: #e8e2d5;
-    border: 2px dashed #c6a96b;
-    border-radius: 12px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 20px;
-    color: #172640;
-}
-
-.gallery-box span {
-    font-size: 38px;
-    margin-bottom: 10px;
-}
-
-.gallery-box p {
-    font-size: 13px;
-}
-
-.note {
-    text-align: center;
-    color: #777;
-    font-size: 13px;
-    margin-top: 20px;
-}
-
-footer {
-    background: #101d35;
-    color: white;
-    text-align: center;
-    padding: 25px 15px;
-    border-top: 3px solid #c6a96b;
-    font-size: 13px;
-}
-
-footer span {
-    color: #e4cc95;
-}
-
-@media(max-width:600px) {
-    .logo { font-size: 29px; }
-    .hero h1 { font-size: 30px; }
-    nav a { margin: 7px; font-size: 12px; }
-}
+@media(max-width:450px){.gallery-grid{grid-template-columns:1fr}}
 </style>
 </head>
 
 <body>
 
+<div class="topbar">LEARNING • GROWING • SUCCEEDING</div>
+
 <header>
-    <div class="logo">ICA</div>
-    <h2>INDIAN CHILDREN'S ACADEMY</h2>
-    <p>LEARNING • GROWING • SUCCEEDING</p>
+<div class="logo">
+<img src="ica-logo.jpg" alt="ICA Logo">
+<div>
+<h2>Indian Children's Academy</h2>
+<small>KNOWLEDGE • VALUES • EXCELLENCE</small>
+</div>
+</div>
+
+<button class="menu" onclick="toggleMenu()">☰</button>
+
+<nav id="nav">
+<a href="index.html">HOME</a>
+<a href="school.html">OUR SCHOOL</a>
+<a href="events.html" class="active">EVENTS</a>
+<a href="contact.html">CONTACT</a>
+</nav>
 </header>
 
-<nav>
-    <a href="index.html">HOME</a>
-    <a href="school.html">SCHOOL INFORMATION</a>
-    <a href="events.html">EVENTS</a>
-    <a href="contact.html">CONTACT US</a>
-</nav>
+<div class="hero">
+<div>
+<h1>Events & Activities</h1>
+<p>Celebrating creativity, learning, talent and achievements at ICA.</p>
+</div>
+</div>
 
-<section class="hero">
-    <h1>School Events</h1>
-    <p>Celebrating Learning, Creativity & Togetherness</p>
+<section>
+<div class="heading">
+<small>CELEBRATING TOGETHER</small>
+<h2>Moments That Matter</h2>
+<p>Every event gives students an opportunity to learn, participate and shine.</p>
+</div>
+
+<div class="cards">
+<div class="card">
+<img src="annual-function.jpg" alt="Annual Function">
+<div class="content">
+<h3>Annual Function</h3>
+<p>A celebration of student talent, creativity and performances. School events create memories and bring the school community together.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="science-project.jpg" alt="Science Project">
+<div class="content">
+<h3>Science & Projects</h3>
+<p>Projects encourage curiosity, practical learning and creative thinking among students.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="student-achievement.jpg" alt="Student Achievement">
+<div class="content">
+<h3>Student Achievements</h3>
+<p>Celebrating the hard work, dedication and accomplishments of our students.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="students-certificates.jpg" alt="Students Certificates">
+<div class="content">
+<h3>Certificates & Recognition</h3>
+<p>Recognising students and appreciating their efforts and participation.</p>
+</div>
+</div>
+</div>
 </section>
 
-<main class="container">
+<section class="gallery">
+<div class="heading">
+<small>OUR SCHOOL GALLERY</small>
+<h2>Glimpses of ICA</h2>
+<p>A collection of special moments from our school.</p>
+</div>
 
-    <h2 class="section-title">Events & Activities</h2>
+<div class="gallery-grid">
+<img src="school-front.jpg" alt="School Front">
+<img src="school-building.jpg" alt="School Building">
+<img src="exhibition-poster.jpg" alt="School Exhibition">
+</div>
+</section>
 
-    <div class="events">
+<section>
+<div class="heading">
+<small>SCHOOL EXHIBITION</small>
+<h2>Explore Our Exhibition</h2>
+<p>Take a look at our school exhibition poster.</p>
+</div>
+<div class="poster">
+<img src="exhibition-poster.jpg" alt="School Exhibition Poster">
+</div>
+</section>
 
-        <div class="event-card">
-            <div class="event-icon">🎭</div>
-            <div class="event-content">
-                <h3>Annual Function</h3>
-                <p>A celebration of student talent, creativity and performances.</p>
-            </div>
-        </div>
-
-        <div class="event-card">
-            <div class="event-icon">🏆</div>
-            <div class="event-content">
-                <h3>Sports Day</h3>
-                <p>Celebrating sportsmanship, teamwork and participation.</p>
-            </div>
-        </div>
-
-        <div class="event-card">
-            <div class="event-icon">🇮🇳</div>
-            <div class="event-content">
-                <h3>Independence Day</h3>
-                <p>Remembering our nation's freedom and celebrating its spirit.</p>
-            </div>
-        </div>
-
-        <div class="event-card">
-            <div class="event-icon">🎨</div>
-            <div class="event-content">
-                <h3>Art & Drawing</h3>
-                <p>Encouraging imagination and artistic creativity.</p>
-            </div>
-        </div>
-
-        <div class="event-card">
-            <div class="event-icon">🔬</div>
-            <div class="event-content">
-                <h3>Science Activities</h3>
-                <p>Exploring ideas through science learning activities.</p>
-            </div>
-        </div>
-
-        <div class="event-card">
-            <div class="event-icon">🎉</div>
-            <div class="event-content">
-                <h3>Republic Day</h3>
-                <p>Celebrating the values and spirit of our Constitution.</p>
-            </div>
-        </div>
-
-    </div>
-
-    <br><br>
-
-    <h2 class="section-title">School Gallery</h2>
-
-    <div class="gallery">
-
-        <div class="gallery-box">
-            <span>📸</span>
-            <h3>Photo Gallery</h3>
-            <p>School event photos will be added here.</p>
-        </div>
-
-        <div class="gallery-box">
-            <span>🎓</span>
-            <h3>Student Activities</h3>
-            <p>Student activity photos will be added here.</p>
-        </div>
-
-        <div class="gallery-box">
-            <span>🏫</span>
-            <h3>School Memories</h3>
-            <p>School memories will be added here.</p>
-        </div>
-
-    </div>
-
-    <p class="note">Note: Event cards show activity categories, not confirmed event dates.</p>
-
-</main>
+<div class="cta">
+<h2>Every Moment Creates a Memory</h2>
+<p>Explore more about Indian Children's Academy.</p>
+<a href="contact.html" class="btn">CONTACT US →</a>
+</div>
 
 <footer>
-    <p>© 2026 <span>Indian Children's Academy</span>. All Rights Reserved.</p>
-    <p>Lal Kuan, Ghaziabad, Uttar Pradesh</p>
+<img src="ica-logo.jpg" alt="ICA Logo">
+<h3>Indian Children's Academy</h3>
+<p>Learning • Growing • Succeeding</p>
+<p>Lal Kuan, Ghaziabad, Uttar Pradesh, India</p>
+<div class="copyright">© 2026 Indian Children's Academy. All Rights Reserved.</div>
 </footer>
+
+<script>
+function toggleMenu(){
+document.getElementById('nav').classList.toggle('show');
+}
+</script>
 
 </body>
 </html>
