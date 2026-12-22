@@ -3,246 +3,157 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Contact Us | Indian Children's Academy</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: 'Poppins', sans-serif;
-    background: #f7f5f0;
-    color: #17243b;
-}
-
-header {
-    background: #101d35;
-    color: white;
-    text-align: center;
-    padding: 35px 15px;
-    border-bottom: 4px solid #d6bd82;
-}
-
-.logo {
-    color: #e4cc95;
-    font-family: 'Playfair Display', serif;
-    font-size: 38px;
-    font-weight: bold;
-}
-
-header p {
-    margin-top: 8px;
-    letter-spacing: 2px;
-    font-size: 13px;
-}
-
-nav {
-    background: #172640;
-    padding: 16px 8px;
-    text-align: center;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 8px 13px;
-    font-size: 13px;
-    font-weight: 500;
-    display: inline-block;
-}
-
-nav a:hover {
-    color: #e4cc95;
-}
-
-.hero {
-    background: linear-gradient(135deg, #101d35, #263b5c);
-    color: white;
-    text-align: center;
-    padding: 65px 20px;
-}
-
-.hero h1 {
-    font-family: 'Playfair Display', serif;
-    font-size: 40px;
-    color: #e4cc95;
-}
-
-.hero p {
-    margin-top: 12px;
-    font-size: 15px;
-}
-
-.container {
-    max-width: 1000px;
-    margin: auto;
-    padding: 45px 20px;
-}
-
-.section-title {
-    text-align: center;
-    font-family: 'Playfair Display', serif;
-    font-size: 30px;
-    color: #142440;
-    margin-bottom: 30px;
-}
-
-.section-title::after {
-    content: "";
-    display: block;
-    width: 65px;
-    height: 3px;
-    background: #c6a96b;
-    margin: 12px auto;
-}
-
-.contact-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 22px;
-}
-
-.contact-card {
-    background: white;
-    padding: 30px 20px;
-    text-align: center;
-    border-radius: 14px;
-    border-bottom: 4px solid #c6a96b;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
-}
-
-.contact-card .icon {
-    font-size: 38px;
-    margin-bottom: 15px;
-}
-
-.contact-card h3 {
-    color: #172b4d;
-    margin-bottom: 10px;
-}
-
-.contact-card p {
-    color: #666;
-    font-size: 14px;
-    line-height: 1.8;
-}
-
-.message-box {
-    background: white;
-    padding: 35px;
-    margin-top: 40px;
-    border-radius: 14px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
-    text-align: center;
-    line-height: 1.9;
-}
-
-.message-box h2 {
-    font-family: 'Playfair Display', serif;
-    color: #172b4d;
-    margin-bottom: 15px;
-}
-
-.message-box p {
-    color: #666;
-    font-size: 14px;
-}
-
-footer {
-    background: #101d35;
-    color: white;
-    text-align: center;
-    padding: 25px 15px;
-    border-top: 3px solid #c6a96b;
-    font-size: 13px;
-}
-
-footer span {
-    color: #e4cc95;
-}
-
-@media(max-width:600px) {
-    .logo { font-size: 29px; }
-    .hero h1 { font-size: 30px; }
-    nav a { margin: 7px; font-size: 12px; }
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;background:#f7f9fc;color:#26344b}
+a{text-decoration:none}
+.topbar{background:#071d49;color:white;text-align:center;padding:9px;font-size:12px;letter-spacing:2px}
+header{background:white;display:flex;align-items:center;justify-content:space-between;padding:14px 7%;box-shadow:0 3px 15px #00000010;position:sticky;top:0;z-index:10}
+.logo{display:flex;align-items:center;gap:12px}
+.logo img{width:55px;height:55px;object-fit:contain}
+.logo h2{font-family:'Playfair Display',serif;color:#09275c;font-size:21px}
+.logo small{color:#b58a37;font-size:10px;letter-spacing:2px}
+nav{display:flex;gap:25px;align-items:center}
+nav a{font-size:13px;font-weight:600;color:#152b50}
+nav a:hover,nav a.active{color:#b58a37}
+.menu{display:none;font-size:26px;background:none;border:0;color:#09275c}
+.hero{background:linear-gradient(90deg,#061b43dd,#061b4366),url('school-front.jpg') center/cover;min-height:320px;display:flex;align-items:center;padding:60px 9%;color:white}
+.hero h1{font-family:'Playfair Display',serif;font-size:46px}
+.hero p{margin-top:15px;font-size:14px;color:#edf2fa}
+section{padding:70px 8%}
+.heading{text-align:center;margin-bottom:40px}
+.heading small{color:#b58a37;letter-spacing:3px;font-weight:700}
+.heading h2{font-family:'Playfair Display',serif;color:#09275c;font-size:34px;margin-top:10px}
+.heading p{color:#68758b;font-size:14px;margin-top:10px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.contact-card{background:white;padding:35px;border-radius:8px;box-shadow:0 5px 20px #071d4910}
+.contact-card h3{font-family:'Playfair Display',serif;color:#09275c;font-size:24px;margin-bottom:22px}
+.info{margin-bottom:25px}
+.info h4{color:#b58a37;font-size:14px;margin-bottom:7px}
+.info p{font-size:14px;color:#68758b;line-height:1.8}
+.map{width:100%;height:320px;border:0;border-radius:8px}
+.map-link{display:inline-block;margin-top:20px;color:#a77c2f;font-size:13px;font-weight:700}
+.note{background:#edf2f8;padding:30px;border-radius:8px;text-align:center}
+.note h3{font-family:'Playfair Display',serif;color:#09275c;font-size:24px}
+.note p{font-size:14px;color:#68758b;line-height:1.9;margin-top:12px}
+.btn{display:inline-block;margin-top:22px;background:#c29a4b;color:#071d49;padding:13px 25px;border-radius:4px;font-weight:700;font-size:13px}
+footer{background:#061735;color:#dce5f4;padding:35px 8%;text-align:center}
+footer img{width:55px;height:55px;object-fit:contain;margin-bottom:10px}
+footer p{font-size:12px;line-height:2;color:#b9c6d9}
+footer .copyright{border-top:1px solid #ffffff22;margin-top:20px;padding-top:18px}
+@media(max-width:800px){
+header{padding:12px 5%}
+.menu{display:block}
+nav{display:none;position:absolute;top:80px;left:0;width:100%;background:white;padding:20px;flex-direction:column;gap:20px}
+nav.show{display:flex}
+.hero{min-height:280px;padding:50px 7%}
+.hero h1{font-size:36px}
+section{padding:50px 7%}
+.contact-grid{grid-template-columns:1fr}
+.heading h2{font-size:28px}
 }
 </style>
 </head>
 
 <body>
 
+<div class="topbar">LEARNING • GROWING • SUCCEEDING</div>
+
 <header>
-    <div class="logo">ICA</div>
-    <h2>INDIAN CHILDREN'S ACADEMY</h2>
-    <p>LEARNING • GROWING • SUCCEEDING</p>
+<div class="logo">
+<img src="ica-logo.jpg" alt="ICA Logo">
+<div>
+<h2>Indian Children's Academy</h2>
+<small>KNOWLEDGE • VALUES • EXCELLENCE</small>
+</div>
+</div>
+
+<button class="menu" onclick="toggleMenu()">☰</button>
+
+<nav id="nav">
+<a href="index.html">HOME</a>
+<a href="school.html">OUR SCHOOL</a>
+<a href="events.html">EVENTS</a>
+<a href="contact.html" class="active">CONTACT</a>
+</nav>
 </header>
 
-<nav>
-    <a href="index.html">HOME</a>
-    <a href="school.html">SCHOOL INFORMATION</a>
-    <a href="events.html">EVENTS</a>
-    <a href="contact.html">CONTACT US</a>
-</nav>
+<div class="hero">
+<div>
+<h1>Contact Us</h1>
+<p>We would love to hear from you. Get in touch with Indian Children's Academy.</p>
+</div>
+</div>
 
-<section class="hero">
-    <h1>Contact Us</h1>
-    <p>We Welcome Your Enquiries</p>
+<section>
+<div class="heading">
+<small>GET IN TOUCH</small>
+<h2>We Are Here to Help</h2>
+<p>For school-related enquiries, you can visit our school at the address below.</p>
+</div>
+
+<div class="contact-grid">
+
+<div class="contact-card">
+<h3>School Information</h3>
+
+<div class="info">
+<h4>📍 SCHOOL ADDRESS</h4>
+<p>Indian Children's Academy<br>
+Lal Kuan, Ghaziabad<br>
+Uttar Pradesh, India</p>
+</div>
+
+<div class="info">
+<h4>🎓 CLASSES</h4>
+<p>Nursery to Class 12</p>
+</div>
+
+<div class="info">
+<h4>🏫 SCHOOL NAME</h4>
+<p>Indian Children's Academy (ICA)</p>
+</div>
+
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Indian+Children%27s+Academy+Lal+Kuan+Ghaziabad" target="_blank">GET DIRECTIONS →</a>
+</div>
+
+<div class="contact-card">
+<h3>Find Our Location</h3>
+<iframe class="map"
+src="https://maps.google.com/maps?q=Indian%20Children's%20Academy%20Lal%20Kuan%20Ghaziabad&t=&z=14&ie=UTF8&iwloc=&output=embed"
+loading="lazy"
+referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+</div>
+
+</div>
 </section>
 
-<main class="container">
-
-    <h2 class="section-title">Get In Touch</h2>
-
-    <div class="contact-grid">
-
-        <div class="contact-card">
-            <div class="icon">📍</div>
-            <h3>School Address</h3>
-            <p>
-                Indian Children's Academy<br>
-                Lal Kuan, Ghaziabad<br>
-                Uttar Pradesh, India
-            </p>
-        </div>
-
-        <div class="contact-card">
-            <div class="icon">🏫</div>
-            <h3>School Name</h3>
-            <p>Indian Children's Academy</p>
-        </div>
-
-        <div class="contact-card">
-            <div class="icon">👨‍💼</div>
-            <h3>School Owner</h3>
-            <p>Mukesh Sharma</p>
-        </div>
-
-    </div>
-
-    <div class="message-box">
-        <h2>Thank You for Visiting ICA</h2>
-
-        <p>
-            Thank you for visiting the official website of
-            Indian Children's Academy.
-            We appreciate your interest in our school.
-            For enquiries, please visit the school at the
-            address mentioned above.
-        </p>
-    </div>
-
-</main>
+<section>
+<div class="note">
+<h3>Have an Enquiry?</h3>
+<p>For admissions and other school-related questions, please visit the school directly and contact the school administration.</p>
+<p>Official phone number and email can be added here once confirmed.</p>
+</div>
+</section>
 
 <footer>
-    <p>© 2026 <span>Indian Children's Academy</span>. All Rights Reserved.</p>
-    <p>Lal Kuan, Ghaziabad, Uttar Pradesh</p>
+<img src="ica-logo.jpg" alt="ICA Logo">
+<h3>Indian Children's Academy</h3>
+<p>Learning • Growing • Succeeding</p>
+<p>Lal Kuan, Ghaziabad, Uttar Pradesh, India</p>
+<div class="copyright">© 2026 Indian Children's Academy. All Rights Reserved.</div>
 </footer>
+
+<script>
+function toggleMenu(){
+document.getElementById('nav').classList.toggle('show');
+}
+</script>
 
 </body>
 </html>
